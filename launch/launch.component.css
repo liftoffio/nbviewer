@@ -17,11 +17,13 @@ button.launch {
   }
 }
 button.open {
+  display: flex;
+  padding: 6px;
   border: none;
+  border-radius: 5px;
   background-color: transparent;
-  color: #777;
   &:hover {
-    color: #e46e2e;
+    background-color: #ddd;
   }
 }
 
@@ -29,10 +31,11 @@ button.open {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px;
+  padding: 10px 0;
   border-radius: 5px;
   border: 1px solid transparent;
   &.open {
+    padding: 10px;
     background-color: #eee;
     border: 1px solid #ddd;
   }
